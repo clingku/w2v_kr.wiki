@@ -4,7 +4,7 @@
 
 **도구 word2vec 사용팁**
 
-[설치]()
+[설치](https://github.com/clingku/w2v_kr/wiki/%EC%84%A4%EC%B9%98)
 
 
 **학습 알고리즘/파라메터 설정**
