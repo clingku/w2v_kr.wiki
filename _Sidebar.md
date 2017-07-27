@@ -11,3 +11,4 @@
 
 **학습 데이터**
 
+[Hyperparameters setting] (https://github.com/clingku/w2v_kr/wiki/Hyperparameters-setting)
